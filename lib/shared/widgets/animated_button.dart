@@ -13,6 +13,7 @@ class AnimatedButton extends StatefulWidget {
     required this.text,
     required this.onTap,
     this.icon,
+
   });
 
   @override
